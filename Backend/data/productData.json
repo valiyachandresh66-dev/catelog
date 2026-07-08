@@ -1,0 +1,221 @@
+[
+  {
+    "id": 856113,
+    "name": "Bellisima Azura",
+    "full_path": "upload_design/8774/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq25.webp",
+    "sku": "BEL-AZ-001",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 39585,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8774/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq25.webp",
+      "upload_design/8774/600x1200mm/o_1jcgd74j11p2b2d21oa1o0d1u0kn.webp",
+      "upload_design/8774/600x1200mm/o_1jcgd74j1ipf10sf126rgas8jao.webp",
+      "upload_design/8774/600x1200mm/o_1jcgd74j122b195919fc3bj3j4p.webp"
+    ]
+  },
+  {
+    "id": 856114,
+    "name": "Marble Royal White",
+    "full_path": "upload_design/8775/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq26.webp",
+    "sku": "MRB-RW-002",
+    "surface_type": ["0"],
+    "category": [
+      {
+        "id": 39586,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8775/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq26.webp"
+    ]
+  },
+  {
+    "id": 856115,
+    "name": "Granite Black Pearl",
+    "full_path": "upload_design/8776/800x800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq27.webp",
+    "sku": "GRN-BP-003",
+    "surface_type": ["1"],
+    "category": [
+      {
+        "id": 39587,
+        "name": "800 x 800 mm",
+        "size_width": "800",
+        "size_height": "800"
+      }
+    ],
+    "images": [
+      "upload_design/8776/800x800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq27.webp"
+    ]
+  },
+  {
+    "id": 856116,
+    "name": "Travertine Beige",
+    "full_path": "upload_design/8777/300x600mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq28.webp",
+    "sku": "TRV-BG-004",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 39588,
+        "name": "300 x 600 mm",
+        "size_width": "600",
+        "size_height": "300"
+      }
+    ],
+    "images": [
+      "upload_design/8777/300x600mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq28.webp"
+    ]
+  },
+  {
+    "id": 856117,
+    "name": "Onyx Emerald",
+    "full_path": "upload_design/8778/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq29.webp",
+    "sku": "ONX-EM-005",
+    "surface_type": ["0"],
+    "category": [
+      {
+        "id": 39589,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8778/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq29.webp"
+    ]
+  },
+  {
+    "id": 856118,
+    "name": "Slate Charcoal",
+    "full_path": "upload_design/8779/400x800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq30.webp",
+    "sku": "SLT-CH-006",
+    "surface_type": ["1"],
+    "category": [
+      {
+        "id": 39590,
+        "name": "400 x 800 mm",
+        "size_width": "800",
+        "size_height": "400"
+      }
+    ],
+    "images": [
+      "upload_design/8779/400x800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq30.webp"
+    ]
+  },
+  {
+    "id": 856119,
+    "name": "Calacatta Gold",
+    "full_path": "upload_design/8780/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq31.webp",
+    "sku": "CAL-GD-007",
+    "surface_type": ["0"],
+    "category": [
+      {
+        "id": 39591,
+        "name": "600 x 1200 mm",
+        "size_width": "1200",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8780/600x1200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq31.webp"
+    ]
+  },
+  {
+    "id": 856120,
+    "name": "Terracotta Clay",
+    "full_path": "upload_design/8781/200x200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq32.webp",
+    "sku": "TRR-CL-008",
+    "surface_type": ["1"],
+    "category": [
+      {
+        "id": 39592,
+        "name": "200 x 200 mm",
+        "size_width": "200",
+        "size_height": "200"
+      }
+    ],
+    "images": [
+      "upload_design/8781/200x200mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq32.webp"
+    ]
+  },
+  {
+    "id": 856121,
+    "name": "Sandstone Desert",
+    "full_path": "upload_design/8782/300x300mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq33.webp",
+    "sku": "SND-DS-009",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 39593,
+        "name": "300 x 300 mm",
+        "size_width": "300",
+        "size_height": "300"
+      }
+    ],
+    "images": [
+      "upload_design/8782/300x300mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq33.webp"
+    ]
+  },
+  {
+    "id": 856122,
+    "name": "Porcelain Pearl",
+    "full_path": "upload_design/8783/600x600mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq34.webp",
+    "sku": "PRC-PL-010",
+    "surface_type": ["0"],
+    "category": [
+      {
+        "id": 39594,
+        "name": "600 x 600 mm",
+        "size_width": "600",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8783/600x600mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq34.webp"
+    ]
+  },
+  {
+    "id": 856123,
+    "name": "Basalt Midnight",
+    "full_path": "upload_design/8784/900x1800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq35.webp",
+    "sku": "BSL-MN-011",
+    "surface_type": ["1"],
+    "category": [
+      {
+        "id": 39595,
+        "name": "900 x 1800 mm",
+        "size_width": "1800",
+        "size_height": "900"
+      }
+    ],
+    "images": [
+      "upload_design/8784/900x1800mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq35.webp"
+    ]
+  },
+  {
+    "id": 856124,
+    "name": "Limestone Ivory",
+    "full_path": "upload_design/8785/600x900mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq36.webp",
+    "sku": "LMS-IV-012",
+    "surface_type": ["0", "1"],
+    "category": [
+      {
+        "id": 39596,
+        "name": "600 x 900 mm",
+        "size_width": "900",
+        "size_height": "600"
+      }
+    ],
+    "images": [
+      "upload_design/8785/600x900mm/o_1jcgd59gt1d0j17oh1g9e1hp11itq36.webp"
+    ]
+  }
+]
